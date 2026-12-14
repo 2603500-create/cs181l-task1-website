@@ -1,0 +1,15 @@
+:root { --bg:#eef4f3; --card:#fff; --ink:#12302e; --main:#0b6e69; --warn:#ffd23f; }
+body.dark { --bg:#0f1f22; --card:#182e32; --ink:#e6f2f0; --main:#0a5551; }
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin:0; background:var(--bg); color:var(--ink); font:17px/1.6 "Trebuchet MS", Verdana, sans-serif; }
+header { background:var(--main); color:#fff; padding:2.5rem 1rem 1rem; text-align:center; }
+h1 { margin:0; font-size:2.4rem; }
+nav { display:flex; flex-wrap:wrap; gap:1rem; justify-content:center; align-items:center; }
+nav a { color:#fff; }
+button { background:var(--warn); color:#12302e; border:0; border-radius:6px; padding:.5rem 1rem; font:inherit; cursor:pointer; }
+main { max-width:720px; margin:auto; padding:1rem; }
+section { background:var(--card); margin:1rem 0; padding:1rem 1.5rem; border-radius:10px; }
+.message { border-left:6px solid var(--warn); padding-left:1rem; }
+footer { text-align:center; padding:1rem; }
+@media (max-width:500px) { h1 { font-size:1.7rem; } nav { flex-direction:column; } }
